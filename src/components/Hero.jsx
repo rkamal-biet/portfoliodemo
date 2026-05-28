@@ -16,7 +16,7 @@ export default function Hero() {
         <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-gray-900 mb-6 leading-tight">
           Hi, I'm{' '}
           <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
-            John Doe
+            Raj Kamal
           </span>
         </h1>
 
